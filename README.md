@@ -4,9 +4,9 @@ A simple and lightweight Employee Management System designed to handle basic emp
 
 ## 🚀 Features
 
-**Add New Employees: Input essential employee details including Name, Email, Department, and Salary
-**View Employees: Display a complete list of all registered employees in a clean layout.
-**Persistent Storage: All data is securely stored and managed within a database.
+Add New Employees: Input essential employee details including Name, Email, Department, and Salary
+View Employees: Display a complete list of all registered employees in a clean layout.
+Persistent Storage: All data is securely stored and managed within a database.
 
 ## 🛠️ Tech Stack
 
